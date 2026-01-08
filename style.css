@@ -1,0 +1,193 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+    list-style: none;
+    font-family: sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+#container{
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    background-color: #000; 
+}
+
+#container::before{
+    content:"";
+    position: absolute;
+    height: 330px;
+    width: 330px;
+    border-radius: 50%;
+    background: linear-gradient(#08ffe6,#fcd200);
+    transform: translate(-490px,-150px);
+}
+
+
+#container::after{
+    content:"";
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    background: linear-gradient(#fcd200,#fc002e);
+    transform: translate(490px,170px);
+}
+
+#container  .ball-1{ 
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background: #40f504;
+    transform: translate(-250px,200px);
+    position: absolute;
+}
+
+#container .ball-2{ 
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    background: #08e2ff;
+    transform: translate(-10px,-220px);
+    position: absolute;
+}
+
+#container  .ball-3{ 
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: #ffc404;
+    transform: translate(150px,250px);
+    position: absolute;
+}
+
+#container .box{
+    height: 86vh;
+    width: 75%;
+    padding: 0 20px;
+    background: rgba(255,255 ,255, 0.1);
+    z-index: 10;
+    display: flex;
+    position: relative;
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(25px) ;  /*!important*/
+    box-shadow: -15px 17px 17px rgba(10,10,10,0.25);
+}
+
+
+#container .box nav{
+    height: 7%;
+    /* background-color: red; */
+    width:95%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin:  15px  auto;
+    z-index: 20;
+    padding: 20px;
+}
+
+.box nav ul li{
+    display: inline-block;
+    padding: 10px 20px;
+} 
+
+
+.box nav ul li a{
+    text-decoration: none;
+    font-size: 13px;
+    cursor: pointer;
+    color: white;
+}
+
+.box nav ul li a:hover{
+    color: #ffc404 !important; 
+}
+
+
+#container .box  nav .logo{
+    font-size: 35px;
+    color: #000;
+    margin-top: 10px;
+    margin-left:20px;
+}
+
+#container .box .contains{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 80%;
+    position: relative;
+    /* margin-left: 8%; */
+    /* background-color: red; */
+    padding-left: 20px;
+    
+}
+
+#container .box .contains .section-1{
+    position: absolute;
+    margin-top: 70px;
+}
+
+#container .box .contains .section-1 h1{
+    font-size: 70px;
+    margin-top: 50px;
+}
+
+#container .box .contains .section-1 h3{
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+#container .box .contains .section-1 p{
+    margin-top: 20px;
+    width: 50%;
+    text-transform: capitalize;
+}
+
+#container .box .contains .section-1 .button{
+    margin-top: 50px;
+}
+
+#container .box .contains .section-1 .button a {
+    padding: 10px 20px;
+    text-decoration: none;
+    border: 1px solid #fff;
+    cursor: pointer;
+    transition: all cubic-bezier(0.39, 0.575, 0.565, 1) 0.4s;
+}
+
+
+#container .box .contains .section-1 .button a:hover{
+    background: #fff;
+    color: #222;
+}
+
+
+#container .box .contains .section-2{
+    position: absolute;
+    height:100%;
+    width: 50%;
+    top: 30%;
+    left: 30%;
+    margin-top: 20px;
+    margin-left: 20%;
+}
+
+#container .box .contains .section-2 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
